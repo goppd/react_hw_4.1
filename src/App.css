@@ -1,0 +1,43 @@
+.container {
+  max-width: 800px;
+  background-color: aquamarine;
+  text-align: center;
+  margin: 30px;
+  padding: 20px;
+  border: 2px solid gray;
+  color: green;
+}
+
+.selector {
+  margin-bottom: 20px;
+  gap: 15px;
+}
+
+select {
+  padding: 10px;
+  font-size: 16px;
+  background-color: yellowgreen;
+  color: green;
+  border: 1px solid gray;
+}
+
+.card {
+  border: 1px solid gray;
+
+  padding: 20px;
+  width: 450px;
+  margin: 20px auto;
+  background: beige;
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  margin-top: 20px;
+}
+
+ul {
+  text-align: left;
+}
